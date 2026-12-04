@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.7",
+	"EngineAssociation": "5.9",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -38,11 +38,6 @@
 		{
 			"Name": "GameFeatures",
 			"Enabled": true
-		},
-		{
-			"Name": "RecoilAnimation",
-			"Enabled": true,
-			"MarketplaceURL": "https://www.fab.com/listings/c664053f-900b-4f33-aa26-4bdb46959e4c"
 		}
 	]
 }
