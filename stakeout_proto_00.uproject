@@ -42,6 +42,10 @@
 		{
 			"Name": "Chooser",
 			"Enabled": true
+		},
+		{
+			"Name": "BlueprintArrange",
+			"Enabled": true
 		}
 	]
 }
